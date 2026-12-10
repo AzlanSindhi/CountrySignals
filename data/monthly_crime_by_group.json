@@ -1,0 +1,503 @@
+[{"month":"2016-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"51"}
+,{"month":"2016-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"407"}
+,{"month":"2016-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2056"}
+,{"month":"2016-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2246"}
+,{"month":"2016-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2016-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"390"}
+,{"month":"2016-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2208"}
+,{"month":"2016-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2084"}
+,{"month":"2016-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"50"}
+,{"month":"2016-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"444"}
+,{"month":"2016-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2109"}
+,{"month":"2016-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2205"}
+,{"month":"2016-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"77"}
+,{"month":"2016-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"439"}
+,{"month":"2016-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2058"}
+,{"month":"2016-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2189"}
+,{"month":"2016-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"60"}
+,{"month":"2016-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"383"}
+,{"month":"2016-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1830"}
+,{"month":"2016-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2134"}
+,{"month":"2016-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"56"}
+,{"month":"2016-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"437"}
+,{"month":"2016-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2119"}
+,{"month":"2016-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2194"}
+,{"month":"2017-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"75"}
+,{"month":"2017-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"415"}
+,{"month":"2017-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1960"}
+,{"month":"2017-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2200"}
+,{"month":"2017-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"54"}
+,{"month":"2017-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"345"}
+,{"month":"2017-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1953"}
+,{"month":"2017-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2055"}
+,{"month":"2017-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"68"}
+,{"month":"2017-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"399"}
+,{"month":"2017-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1910"}
+,{"month":"2017-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2287"}
+,{"month":"2017-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"57"}
+,{"month":"2017-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"388"}
+,{"month":"2017-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1898"}
+,{"month":"2017-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2104"}
+,{"month":"2017-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"58"}
+,{"month":"2017-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"422"}
+,{"month":"2017-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2112"}
+,{"month":"2017-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2270"}
+,{"month":"2017-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"69"}
+,{"month":"2017-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"419"}
+,{"month":"2017-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2018"}
+,{"month":"2017-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2175"}
+,{"month":"2017-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"44"}
+,{"month":"2017-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"427"}
+,{"month":"2017-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2039"}
+,{"month":"2017-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2112"}
+,{"month":"2017-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"35"}
+,{"month":"2017-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"392"}
+,{"month":"2017-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2200"}
+,{"month":"2017-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2264"}
+,{"month":"2017-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"50"}
+,{"month":"2017-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"442"}
+,{"month":"2017-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2082"}
+,{"month":"2017-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2234"}
+,{"month":"2017-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"57"}
+,{"month":"2017-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"455"}
+,{"month":"2017-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2191"}
+,{"month":"2017-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2270"}
+,{"month":"2017-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"71"}
+,{"month":"2017-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"460"}
+,{"month":"2017-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1915"}
+,{"month":"2017-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2332"}
+,{"month":"2017-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2017-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"427"}
+,{"month":"2017-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2004"}
+,{"month":"2017-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2096"}
+,{"month":"2018-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"43"}
+,{"month":"2018-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"432"}
+,{"month":"2018-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1779"}
+,{"month":"2018-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2212"}
+,{"month":"2018-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2018-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"370"}
+,{"month":"2018-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1622"}
+,{"month":"2018-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2189"}
+,{"month":"2018-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"54"}
+,{"month":"2018-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"419"}
+,{"month":"2018-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1652"}
+,{"month":"2018-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2262"}
+,{"month":"2018-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"60"}
+,{"month":"2018-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"402"}
+,{"month":"2018-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1749"}
+,{"month":"2018-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2369"}
+,{"month":"2018-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2018-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"468"}
+,{"month":"2018-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1863"}
+,{"month":"2018-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2243"}
+,{"month":"2018-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2018-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"446"}
+,{"month":"2018-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1964"}
+,{"month":"2018-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2265"}
+,{"month":"2018-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2018-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"381"}
+,{"month":"2018-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1954"}
+,{"month":"2018-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2405"}
+,{"month":"2018-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"40"}
+,{"month":"2018-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"454"}
+,{"month":"2018-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1901"}
+,{"month":"2018-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2298"}
+,{"month":"2018-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"45"}
+,{"month":"2018-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"458"}
+,{"month":"2018-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1791"}
+,{"month":"2018-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2113"}
+,{"month":"2018-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2018-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"469"}
+,{"month":"2018-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1820"}
+,{"month":"2018-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2337"}
+,{"month":"2018-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"55"}
+,{"month":"2018-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"395"}
+,{"month":"2018-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1734"}
+,{"month":"2018-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2209"}
+,{"month":"2018-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2018-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"453"}
+,{"month":"2018-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1817"}
+,{"month":"2018-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2146"}
+,{"month":"2019-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"67"}
+,{"month":"2019-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"386"}
+,{"month":"2019-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1735"}
+,{"month":"2019-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1914"}
+,{"month":"2019-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"60"}
+,{"month":"2019-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"384"}
+,{"month":"2019-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1474"}
+,{"month":"2019-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1926"}
+,{"month":"2019-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"64"}
+,{"month":"2019-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"448"}
+,{"month":"2019-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1709"}
+,{"month":"2019-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2396"}
+,{"month":"2019-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2019-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"422"}
+,{"month":"2019-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1756"}
+,{"month":"2019-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2260"}
+,{"month":"2019-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"72"}
+,{"month":"2019-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"452"}
+,{"month":"2019-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1932"}
+,{"month":"2019-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2289"}
+,{"month":"2019-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"55"}
+,{"month":"2019-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"459"}
+,{"month":"2019-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1834"}
+,{"month":"2019-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1973"}
+,{"month":"2019-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"35"}
+,{"month":"2019-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"402"}
+,{"month":"2019-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1998"}
+,{"month":"2019-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2090"}
+,{"month":"2019-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"34"}
+,{"month":"2019-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"394"}
+,{"month":"2019-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2082"}
+,{"month":"2019-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1916"}
+,{"month":"2019-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2019-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"435"}
+,{"month":"2019-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1835"}
+,{"month":"2019-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1984"}
+,{"month":"2019-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"67"}
+,{"month":"2019-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"414"}
+,{"month":"2019-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2093"}
+,{"month":"2019-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1979"}
+,{"month":"2019-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"38"}
+,{"month":"2019-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"425"}
+,{"month":"2019-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2014"}
+,{"month":"2019-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1948"}
+,{"month":"2019-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2019-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"416"}
+,{"month":"2019-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1940"}
+,{"month":"2019-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1909"}
+,{"month":"2020-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2020-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"427"}
+,{"month":"2020-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2047"}
+,{"month":"2020-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"2006"}
+,{"month":"2020-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"52"}
+,{"month":"2020-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"384"}
+,{"month":"2020-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1746"}
+,{"month":"2020-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1990"}
+,{"month":"2020-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"78"}
+,{"month":"2020-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"400"}
+,{"month":"2020-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1815"}
+,{"month":"2020-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1692"}
+,{"month":"2020-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"38"}
+,{"month":"2020-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"307"}
+,{"month":"2020-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1528"}
+,{"month":"2020-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1036"}
+,{"month":"2020-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2020-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"364"}
+,{"month":"2020-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1792"}
+,{"month":"2020-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1415"}
+,{"month":"2020-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"32"}
+,{"month":"2020-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"350"}
+,{"month":"2020-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1880"}
+,{"month":"2020-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1218"}
+,{"month":"2020-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"29"}
+,{"month":"2020-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"380"}
+,{"month":"2020-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2118"}
+,{"month":"2020-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1325"}
+,{"month":"2020-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"35"}
+,{"month":"2020-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"402"}
+,{"month":"2020-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2051"}
+,{"month":"2020-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1292"}
+,{"month":"2020-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"41"}
+,{"month":"2020-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"368"}
+,{"month":"2020-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2058"}
+,{"month":"2020-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1386"}
+,{"month":"2020-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"43"}
+,{"month":"2020-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"364"}
+,{"month":"2020-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2032"}
+,{"month":"2020-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1354"}
+,{"month":"2020-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"48"}
+,{"month":"2020-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"349"}
+,{"month":"2020-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2040"}
+,{"month":"2020-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1194"}
+,{"month":"2020-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"29"}
+,{"month":"2020-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"374"}
+,{"month":"2020-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2045"}
+,{"month":"2020-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1334"}
+,{"month":"2021-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"30"}
+,{"month":"2021-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"337"}
+,{"month":"2021-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1893"}
+,{"month":"2021-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1242"}
+,{"month":"2021-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"24"}
+,{"month":"2021-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"291"}
+,{"month":"2021-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1675"}
+,{"month":"2021-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1143"}
+,{"month":"2021-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"34"}
+,{"month":"2021-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"405"}
+,{"month":"2021-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2030"}
+,{"month":"2021-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1343"}
+,{"month":"2021-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"29"}
+,{"month":"2021-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"392"}
+,{"month":"2021-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1744"}
+,{"month":"2021-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1267"}
+,{"month":"2021-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"25"}
+,{"month":"2021-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"415"}
+,{"month":"2021-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1986"}
+,{"month":"2021-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1406"}
+,{"month":"2021-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"33"}
+,{"month":"2021-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"424"}
+,{"month":"2021-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2033"}
+,{"month":"2021-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1334"}
+,{"month":"2021-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"41"}
+,{"month":"2021-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"488"}
+,{"month":"2021-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2024"}
+,{"month":"2021-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1359"}
+,{"month":"2021-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"27"}
+,{"month":"2021-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"378"}
+,{"month":"2021-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1896"}
+,{"month":"2021-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1342"}
+,{"month":"2021-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"36"}
+,{"month":"2021-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"520"}
+,{"month":"2021-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1909"}
+,{"month":"2021-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1405"}
+,{"month":"2021-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2021-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"528"}
+,{"month":"2021-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2173"}
+,{"month":"2021-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1482"}
+,{"month":"2021-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"53"}
+,{"month":"2021-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"485"}
+,{"month":"2021-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1854"}
+,{"month":"2021-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1406"}
+,{"month":"2021-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2021-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"423"}
+,{"month":"2021-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1966"}
+,{"month":"2021-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1489"}
+,{"month":"2022-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"40"}
+,{"month":"2022-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"424"}
+,{"month":"2022-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1959"}
+,{"month":"2022-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1259"}
+,{"month":"2022-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"49"}
+,{"month":"2022-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"483"}
+,{"month":"2022-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1784"}
+,{"month":"2022-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1421"}
+,{"month":"2022-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"57"}
+,{"month":"2022-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"487"}
+,{"month":"2022-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2091"}
+,{"month":"2022-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1668"}
+,{"month":"2022-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"55"}
+,{"month":"2022-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"465"}
+,{"month":"2022-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1860"}
+,{"month":"2022-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1451"}
+,{"month":"2022-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"61"}
+,{"month":"2022-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"505"}
+,{"month":"2022-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1980"}
+,{"month":"2022-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1592"}
+,{"month":"2022-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"58"}
+,{"month":"2022-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"469"}
+,{"month":"2022-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2000"}
+,{"month":"2022-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1585"}
+,{"month":"2022-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"57"}
+,{"month":"2022-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"446"}
+,{"month":"2022-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2040"}
+,{"month":"2022-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1432"}
+,{"month":"2022-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"33"}
+,{"month":"2022-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"462"}
+,{"month":"2022-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2302"}
+,{"month":"2022-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1376"}
+,{"month":"2022-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"55"}
+,{"month":"2022-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"426"}
+,{"month":"2022-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2231"}
+,{"month":"2022-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1532"}
+,{"month":"2022-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"50"}
+,{"month":"2022-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"469"}
+,{"month":"2022-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2248"}
+,{"month":"2022-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1482"}
+,{"month":"2022-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2022-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"417"}
+,{"month":"2022-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2095"}
+,{"month":"2022-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1554"}
+,{"month":"2022-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2022-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"423"}
+,{"month":"2022-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2187"}
+,{"month":"2022-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1589"}
+,{"month":"2023-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"61"}
+,{"month":"2023-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"528"}
+,{"month":"2023-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2189"}
+,{"month":"2023-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1658"}
+,{"month":"2023-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"53"}
+,{"month":"2023-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"447"}
+,{"month":"2023-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2046"}
+,{"month":"2023-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1578"}
+,{"month":"2023-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"75"}
+,{"month":"2023-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"532"}
+,{"month":"2023-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2242"}
+,{"month":"2023-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1733"}
+,{"month":"2023-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"60"}
+,{"month":"2023-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"491"}
+,{"month":"2023-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2201"}
+,{"month":"2023-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1614"}
+,{"month":"2023-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"101"}
+,{"month":"2023-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"570"}
+,{"month":"2023-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2239"}
+,{"month":"2023-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1656"}
+,{"month":"2023-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"82"}
+,{"month":"2023-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"506"}
+,{"month":"2023-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2311"}
+,{"month":"2023-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1410"}
+,{"month":"2023-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"45"}
+,{"month":"2023-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"476"}
+,{"month":"2023-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2389"}
+,{"month":"2023-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1011"}
+,{"month":"2023-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"470"}
+,{"month":"2023-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2580"}
+,{"month":"2023-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"445"}
+,{"month":"2023-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"1"}
+,{"month":"2023-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"499"}
+,{"month":"2023-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2518"}
+,{"month":"2023-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"400"}
+,{"month":"2023-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"4"}
+,{"month":"2023-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"523"}
+,{"month":"2023-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2715"}
+,{"month":"2023-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"497"}
+,{"month":"2023-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"5"}
+,{"month":"2023-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"451"}
+,{"month":"2023-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2613"}
+,{"month":"2023-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"484"}
+,{"month":"2023-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"3"}
+,{"month":"2023-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"475"}
+,{"month":"2023-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2363"}
+,{"month":"2023-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"500"}
+,{"month":"2024-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"4"}
+,{"month":"2024-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"448"}
+,{"month":"2024-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2328"}
+,{"month":"2024-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"579"}
+,{"month":"2024-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"26"}
+,{"month":"2024-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"496"}
+,{"month":"2024-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2154"}
+,{"month":"2024-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"856"}
+,{"month":"2024-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"49"}
+,{"month":"2024-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"516"}
+,{"month":"2024-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2212"}
+,{"month":"2024-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1461"}
+,{"month":"2024-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"55"}
+,{"month":"2024-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"505"}
+,{"month":"2024-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2112"}
+,{"month":"2024-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1582"}
+,{"month":"2024-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2024-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"605"}
+,{"month":"2024-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2534"}
+,{"month":"2024-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1584"}
+,{"month":"2024-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"58"}
+,{"month":"2024-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"508"}
+,{"month":"2024-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2152"}
+,{"month":"2024-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1463"}
+,{"month":"2024-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"47"}
+,{"month":"2024-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"452"}
+,{"month":"2024-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2444"}
+,{"month":"2024-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1410"}
+,{"month":"2024-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"32"}
+,{"month":"2024-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"456"}
+,{"month":"2024-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2380"}
+,{"month":"2024-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1423"}
+,{"month":"2024-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"53"}
+,{"month":"2024-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"455"}
+,{"month":"2024-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2341"}
+,{"month":"2024-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1569"}
+,{"month":"2024-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"61"}
+,{"month":"2024-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"505"}
+,{"month":"2024-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2443"}
+,{"month":"2024-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1514"}
+,{"month":"2024-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"65"}
+,{"month":"2024-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"472"}
+,{"month":"2024-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2207"}
+,{"month":"2024-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1410"}
+,{"month":"2024-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"51"}
+,{"month":"2024-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"439"}
+,{"month":"2024-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2117"}
+,{"month":"2024-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1485"}
+,{"month":"2025-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2025-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"383"}
+,{"month":"2025-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1940"}
+,{"month":"2025-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1419"}
+,{"month":"2025-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2025-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"360"}
+,{"month":"2025-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1839"}
+,{"month":"2025-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1192"}
+,{"month":"2025-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"54"}
+,{"month":"2025-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"478"}
+,{"month":"2025-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2186"}
+,{"month":"2025-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1541"}
+,{"month":"2025-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"70"}
+,{"month":"2025-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"444"}
+,{"month":"2025-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1954"}
+,{"month":"2025-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1487"}
+,{"month":"2025-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"58"}
+,{"month":"2025-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"464"}
+,{"month":"2025-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2167"}
+,{"month":"2025-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1587"}
+,{"month":"2025-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"66"}
+,{"month":"2025-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"465"}
+,{"month":"2025-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2017"}
+,{"month":"2025-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1438"}
+,{"month":"2025-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"46"}
+,{"month":"2025-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"423"}
+,{"month":"2025-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2129"}
+,{"month":"2025-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1400"}
+,{"month":"2025-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"48"}
+,{"month":"2025-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"420"}
+,{"month":"2025-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2134"}
+,{"month":"2025-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1557"}
+,{"month":"2025-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"71"}
+,{"month":"2025-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"486"}
+,{"month":"2025-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1925"}
+,{"month":"2025-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1533"}
+,{"month":"2025-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"85"}
+,{"month":"2025-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"438"}
+,{"month":"2025-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1889"}
+,{"month":"2025-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1516"}
+,{"month":"2025-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"80"}
+,{"month":"2025-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"450"}
+,{"month":"2025-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1757"}
+,{"month":"2025-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1444"}
+,{"month":"2025-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"64"}
+,{"month":"2025-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"459"}
+,{"month":"2025-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1765"}
+,{"month":"2025-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1584"}
+,{"month":"2026-01-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"70"}
+,{"month":"2026-01-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"411"}
+,{"month":"2026-01-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1837"}
+,{"month":"2026-01-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1579"}
+,{"month":"2026-02-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"65"}
+,{"month":"2026-02-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"376"}
+,{"month":"2026-02-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1602"}
+,{"month":"2026-02-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1543"}
+,{"month":"2026-03-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"75"}
+,{"month":"2026-03-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"445"}
+,{"month":"2026-03-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1732"}
+,{"month":"2026-03-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1623"}
+,{"month":"2026-04-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"59"}
+,{"month":"2026-04-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"431"}
+,{"month":"2026-04-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1830"}
+,{"month":"2026-04-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1510"}
+,{"month":"2026-05-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"56"}
+,{"month":"2026-05-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"495"}
+,{"month":"2026-05-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"2060"}
+,{"month":"2026-05-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1597"}
+,{"month":"2026-06-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"50"}
+,{"month":"2026-06-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"480"}
+,{"month":"2026-06-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1982"}
+,{"month":"2026-06-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1585"}
+,{"month":"2026-07-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"51"}
+,{"month":"2026-07-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"392"}
+,{"month":"2026-07-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1979"}
+,{"month":"2026-07-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1488"}
+,{"month":"2026-08-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"44"}
+,{"month":"2026-08-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"454"}
+,{"month":"2026-08-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1646"}
+,{"month":"2026-08-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1493"}
+,{"month":"2026-09-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"80"}
+,{"month":"2026-09-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"409"}
+,{"month":"2026-09-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1610"}
+,{"month":"2026-09-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1548"}
+,{"month":"2026-10-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"70"}
+,{"month":"2026-10-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"483"}
+,{"month":"2026-10-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1574"}
+,{"month":"2026-10-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1590"}
+,{"month":"2026-11-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"63"}
+,{"month":"2026-11-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"415"}
+,{"month":"2026-11-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"1535"}
+,{"month":"2026-11-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"1434"}
+,{"month":"2026-12-01T00:00:00.000","crime_group":"Crime Against Not a Crime","total_records":"15"}
+,{"month":"2026-12-01T00:00:00.000","crime_group":"Crime Against Person","total_records":"85"}
+,{"month":"2026-12-01T00:00:00.000","crime_group":"Crime Against Property","total_records":"239"}
+,{"month":"2026-12-01T00:00:00.000","crime_group":"Crime Against Society","total_records":"260"}]

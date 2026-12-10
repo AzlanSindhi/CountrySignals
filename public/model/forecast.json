@@ -1,0 +1,608 @@
+{
+  "generatedAt": "2026-12-10T10:34:30.824844+00:00",
+  "source": {
+    "name": "Montgomery County Crime",
+    "datasetId": "icn6-v9z3",
+    "url": "https://data.montgomerycountymd.gov/d/icn6-v9z3"
+  },
+  "trainingStart": "2016-07-01",
+  "trainingEnd": "2026-11-01",
+  "trainingMonths": 125,
+  "validation": {
+    "folds": 5,
+    "monthsPerFold": 12,
+    "selectedModel": "random_forest",
+    "selectedLabel": "Random forest",
+    "metrics": {
+      "seasonal_naive": {
+        "wape": 0.0953,
+        "mae": 380.7,
+        "rmse": 468.5,
+        "bias": 31.7
+      },
+      "random_forest": {
+        "wape": 0.089,
+        "mae": 355.4,
+        "rmse": 427.4,
+        "bias": 142.9
+      }
+    },
+    "groupMetrics": {
+      "Crime Against Not a Crime": {
+        "seasonal_naive": {
+          "wape": 0.3931,
+          "mae": 22.3,
+          "rmse": 28.4,
+          "bias": -10.9
+        },
+        "random_forest": {
+          "wape": 0.2472,
+          "mae": 14.0,
+          "rmse": 17.8,
+          "bias": -5.9
+        }
+      },
+      "Crime Against Person": {
+        "seasonal_naive": {
+          "wape": 0.0893,
+          "mae": 40.4,
+          "rmse": 51.1,
+          "bias": 22.3
+        },
+        "random_forest": {
+          "wape": 0.0828,
+          "mae": 37.4,
+          "rmse": 46.3,
+          "bias": 22.9
+        }
+      },
+      "Crime Against Property": {
+        "seasonal_naive": {
+          "wape": 0.1223,
+          "mae": 248.1,
+          "rmse": 284.4,
+          "bias": 220.5
+        },
+        "random_forest": {
+          "wape": 0.1378,
+          "mae": 279.6,
+          "rmse": 319.5,
+          "bias": 277.9
+        }
+      },
+      "Crime Against Society": {
+        "seasonal_naive": {
+          "wape": 0.2216,
+          "mae": 322.6,
+          "rmse": 512.0,
+          "bias": -200.2
+        },
+        "random_forest": {
+          "wape": 0.1367,
+          "mae": 199.1,
+          "rmse": 344.7,
+          "bias": -152.0
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "month": "2023-12-01",
+      "actual": 3341.0
+    },
+    {
+      "month": "2024-01-01",
+      "actual": 3359.0
+    },
+    {
+      "month": "2024-02-01",
+      "actual": 3532.0
+    },
+    {
+      "month": "2024-03-01",
+      "actual": 4238.0
+    },
+    {
+      "month": "2024-04-01",
+      "actual": 4254.0
+    },
+    {
+      "month": "2024-05-01",
+      "actual": 4782.0
+    },
+    {
+      "month": "2024-06-01",
+      "actual": 4181.0
+    },
+    {
+      "month": "2024-07-01",
+      "actual": 4353.0
+    },
+    {
+      "month": "2024-08-01",
+      "actual": 4291.0
+    },
+    {
+      "month": "2024-09-01",
+      "actual": 4418.0
+    },
+    {
+      "month": "2024-10-01",
+      "actual": 4523.0
+    },
+    {
+      "month": "2024-11-01",
+      "actual": 4154.0
+    },
+    {
+      "month": "2024-12-01",
+      "actual": 4092.0
+    },
+    {
+      "month": "2025-01-01",
+      "actual": 3788.0
+    },
+    {
+      "month": "2025-02-01",
+      "actual": 3437.0
+    },
+    {
+      "month": "2025-03-01",
+      "actual": 4259.0
+    },
+    {
+      "month": "2025-04-01",
+      "actual": 3955.0
+    },
+    {
+      "month": "2025-05-01",
+      "actual": 4276.0
+    },
+    {
+      "month": "2025-06-01",
+      "actual": 3986.0
+    },
+    {
+      "month": "2025-07-01",
+      "actual": 3998.0
+    },
+    {
+      "month": "2025-08-01",
+      "actual": 4159.0
+    },
+    {
+      "month": "2025-09-01",
+      "actual": 4015.0
+    },
+    {
+      "month": "2025-10-01",
+      "actual": 3928.0
+    },
+    {
+      "month": "2025-11-01",
+      "actual": 3731.0
+    },
+    {
+      "month": "2025-12-01",
+      "actual": 3872.0
+    },
+    {
+      "month": "2026-01-01",
+      "actual": 3897.0
+    },
+    {
+      "month": "2026-02-01",
+      "actual": 3586.0
+    },
+    {
+      "month": "2026-03-01",
+      "actual": 3875.0
+    },
+    {
+      "month": "2026-04-01",
+      "actual": 3830.0
+    },
+    {
+      "month": "2026-05-01",
+      "actual": 4208.0
+    },
+    {
+      "month": "2026-06-01",
+      "actual": 4097.0
+    },
+    {
+      "month": "2026-07-01",
+      "actual": 3910.0
+    },
+    {
+      "month": "2026-08-01",
+      "actual": 3637.0
+    },
+    {
+      "month": "2026-09-01",
+      "actual": 3647.0
+    },
+    {
+      "month": "2026-10-01",
+      "actual": 3717.0
+    },
+    {
+      "month": "2026-11-01",
+      "actual": 3447.0
+    }
+  ],
+  "forecast": [
+    {
+      "month": "2026-12-01",
+      "forecast": 3659,
+      "lower": 3045,
+      "upper": 4426
+    },
+    {
+      "month": "2027-01-01",
+      "forecast": 3762,
+      "lower": 3147,
+      "upper": 4531
+    },
+    {
+      "month": "2027-02-01",
+      "forecast": 3739,
+      "lower": 3125,
+      "upper": 4509
+    },
+    {
+      "month": "2027-03-01",
+      "forecast": 3807,
+      "lower": 3192,
+      "upper": 4576
+    },
+    {
+      "month": "2027-04-01",
+      "forecast": 3809,
+      "lower": 3194,
+      "upper": 4579
+    },
+    {
+      "month": "2027-05-01",
+      "forecast": 3932,
+      "lower": 3317,
+      "upper": 4700
+    },
+    {
+      "month": "2027-06-01",
+      "forecast": 3932,
+      "lower": 3316,
+      "upper": 4700
+    },
+    {
+      "month": "2027-07-01",
+      "forecast": 3922,
+      "lower": 3307,
+      "upper": 4692
+    },
+    {
+      "month": "2027-08-01",
+      "forecast": 3849,
+      "lower": 3235,
+      "upper": 4619
+    },
+    {
+      "month": "2027-09-01",
+      "forecast": 3869,
+      "lower": 3254,
+      "upper": 4638
+    },
+    {
+      "month": "2027-10-01",
+      "forecast": 3855,
+      "lower": 3240,
+      "upper": 4623
+    },
+    {
+      "month": "2027-11-01",
+      "forecast": 3762,
+      "lower": 3147,
+      "upper": 4531
+    }
+  ],
+  "forecastByGroup": {
+    "Crime Against Not a Crime": [
+      {
+        "month": "2026-12-01",
+        "forecast": 66,
+        "lower": 53,
+        "upper": 96
+      },
+      {
+        "month": "2027-01-01",
+        "forecast": 65,
+        "lower": 53,
+        "upper": 96
+      },
+      {
+        "month": "2027-02-01",
+        "forecast": 65,
+        "lower": 53,
+        "upper": 96
+      },
+      {
+        "month": "2027-03-01",
+        "forecast": 64,
+        "lower": 52,
+        "upper": 95
+      },
+      {
+        "month": "2027-04-01",
+        "forecast": 63,
+        "lower": 50,
+        "upper": 94
+      },
+      {
+        "month": "2027-05-01",
+        "forecast": 64,
+        "lower": 51,
+        "upper": 95
+      },
+      {
+        "month": "2027-06-01",
+        "forecast": 57,
+        "lower": 44,
+        "upper": 87
+      },
+      {
+        "month": "2027-07-01",
+        "forecast": 51,
+        "lower": 38,
+        "upper": 82
+      },
+      {
+        "month": "2027-08-01",
+        "forecast": 49,
+        "lower": 36,
+        "upper": 80
+      },
+      {
+        "month": "2027-09-01",
+        "forecast": 65,
+        "lower": 52,
+        "upper": 96
+      },
+      {
+        "month": "2027-10-01",
+        "forecast": 68,
+        "lower": 56,
+        "upper": 99
+      },
+      {
+        "month": "2027-11-01",
+        "forecast": 70,
+        "lower": 57,
+        "upper": 100
+      }
+    ],
+    "Crime Against Person": [
+      {
+        "month": "2026-12-01",
+        "forecast": 436,
+        "lower": 372,
+        "upper": 460
+      },
+      {
+        "month": "2027-01-01",
+        "forecast": 426,
+        "lower": 361,
+        "upper": 450
+      },
+      {
+        "month": "2027-02-01",
+        "forecast": 434,
+        "lower": 369,
+        "upper": 458
+      },
+      {
+        "month": "2027-03-01",
+        "forecast": 443,
+        "lower": 378,
+        "upper": 467
+      },
+      {
+        "month": "2027-04-01",
+        "forecast": 450,
+        "lower": 385,
+        "upper": 474
+      },
+      {
+        "month": "2027-05-01",
+        "forecast": 441,
+        "lower": 376,
+        "upper": 465
+      },
+      {
+        "month": "2027-06-01",
+        "forecast": 443,
+        "lower": 378,
+        "upper": 467
+      },
+      {
+        "month": "2027-07-01",
+        "forecast": 435,
+        "lower": 370,
+        "upper": 459
+      },
+      {
+        "month": "2027-08-01",
+        "forecast": 439,
+        "lower": 375,
+        "upper": 464
+      },
+      {
+        "month": "2027-09-01",
+        "forecast": 442,
+        "lower": 377,
+        "upper": 466
+      },
+      {
+        "month": "2027-10-01",
+        "forecast": 445,
+        "lower": 380,
+        "upper": 469
+      },
+      {
+        "month": "2027-11-01",
+        "forecast": 438,
+        "lower": 373,
+        "upper": 462
+      }
+    ],
+    "Crime Against Property": [
+      {
+        "month": "2026-12-01",
+        "forecast": 1674,
+        "lower": 1213,
+        "upper": 1601
+      },
+      {
+        "month": "2027-01-01",
+        "forecast": 1738,
+        "lower": 1277,
+        "upper": 1666
+      },
+      {
+        "month": "2027-02-01",
+        "forecast": 1700,
+        "lower": 1239,
+        "upper": 1628
+      },
+      {
+        "month": "2027-03-01",
+        "forecast": 1724,
+        "lower": 1263,
+        "upper": 1652
+      },
+      {
+        "month": "2027-04-01",
+        "forecast": 1760,
+        "lower": 1299,
+        "upper": 1688
+      },
+      {
+        "month": "2027-05-01",
+        "forecast": 1850,
+        "lower": 1389,
+        "upper": 1777
+      },
+      {
+        "month": "2027-06-01",
+        "forecast": 1903,
+        "lower": 1442,
+        "upper": 1831
+      },
+      {
+        "month": "2027-07-01",
+        "forecast": 1928,
+        "lower": 1467,
+        "upper": 1856
+      },
+      {
+        "month": "2027-08-01",
+        "forecast": 1842,
+        "lower": 1381,
+        "upper": 1769
+      },
+      {
+        "month": "2027-09-01",
+        "forecast": 1829,
+        "lower": 1368,
+        "upper": 1756
+      },
+      {
+        "month": "2027-10-01",
+        "forecast": 1793,
+        "lower": 1332,
+        "upper": 1720
+      },
+      {
+        "month": "2027-11-01",
+        "forecast": 1721,
+        "lower": 1260,
+        "upper": 1649
+      }
+    ],
+    "Crime Against Society": [
+      {
+        "month": "2026-12-01",
+        "forecast": 1483,
+        "lower": 1407,
+        "upper": 2269
+      },
+      {
+        "month": "2027-01-01",
+        "forecast": 1533,
+        "lower": 1456,
+        "upper": 2319
+      },
+      {
+        "month": "2027-02-01",
+        "forecast": 1540,
+        "lower": 1464,
+        "upper": 2327
+      },
+      {
+        "month": "2027-03-01",
+        "forecast": 1576,
+        "lower": 1499,
+        "upper": 2362
+      },
+      {
+        "month": "2027-04-01",
+        "forecast": 1536,
+        "lower": 1460,
+        "upper": 2323
+      },
+      {
+        "month": "2027-05-01",
+        "forecast": 1577,
+        "lower": 1501,
+        "upper": 2363
+      },
+      {
+        "month": "2027-06-01",
+        "forecast": 1529,
+        "lower": 1452,
+        "upper": 2315
+      },
+      {
+        "month": "2027-07-01",
+        "forecast": 1508,
+        "lower": 1432,
+        "upper": 2295
+      },
+      {
+        "month": "2027-08-01",
+        "forecast": 1519,
+        "lower": 1443,
+        "upper": 2306
+      },
+      {
+        "month": "2027-09-01",
+        "forecast": 1533,
+        "lower": 1457,
+        "upper": 2320
+      },
+      {
+        "month": "2027-10-01",
+        "forecast": 1549,
+        "lower": 1472,
+        "upper": 2335
+      },
+      {
+        "month": "2027-11-01",
+        "forecast": 1533,
+        "lower": 1457,
+        "upper": 2320
+      }
+    ]
+  },
+  "interpretation": "Forecast of published offence-record counts. Not unique incidents, a crime rate, or a prediction of individual risk. Historical backtest error ranges are illustrative, not formal prediction intervals."
+}

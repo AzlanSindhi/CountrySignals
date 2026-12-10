@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env*
+!.env.example
+.vercel/
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+dataset_coursework1.csv
+*.py[cod]
